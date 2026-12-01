@@ -1,0 +1,500 @@
+----------1/12/26
+
+Constructor
+=> special type of function which is called automatic
+when create its object
+=> class name same as method name
+=> void not
+=> non return
+
+single / default
+=> 1 method
+
+parameterised
+=> multiple methods
+=> call => pass parameter
+
+copy
+=> one constructor data use to another constructor
+=========================
+#include<iostream.h>
+#include<conio.h>
+//single / default
+/*
+class myClass
+{
+	public:
+	myClass()
+	{
+		cout<<"============1";
+	}
+	void myMSG()
+	{
+		cout<<"\nThis is test function";
+	}
+};
+void main()
+{
+
+	clrscr();
+	myClass m;
+	m.myMSG();
+
+	getch();
+}
+
+*/
+======================
+//paramterised
+
+/*
+class myClass
+{
+	public:
+	myClass()
+	{
+		cout<<"============1";
+	}
+	myClass(int a)
+	{
+		cout<<"\n===========2";
+	}
+	myClass(int b,int c)
+	{
+		cout<<"\n===========3";
+	}
+
+
+};
+void main()
+{
+
+	clrscr();
+	myClass m;
+
+
+
+	getch();
+}
+
+*/
+
+/*
+========================
+class myClass
+{
+	public:
+	myClass()
+	{
+		cout<<"============1";
+	}
+	myClass(int a)
+	{
+		cout<<"\n===========2";
+	}
+	myClass(int b,int c)
+	{
+		cout<<"\n===========3";
+	}
+
+
+};
+void main()
+{
+
+	clrscr();
+	myClass m;
+	myClass m1(12);
+	myClass m2(34,45);
+
+
+
+	getch();
+}
+
+*/
+
+
+//copy
+
+
+
+class myClass
+{
+	public:
+	int a;
+	myClass()
+	{
+		a=45;
+		cout<<"============ ";
+	}
+	myClass(myClass &m)
+	{
+		cout<<m.a;
+	}
+
+
+
+};
+void main()
+{
+
+	clrscr();
+	myClass m;
+	myClass m1(m);
+
+
+
+	getch();
+}
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------
+
+
+
+#include<iostream.h>
+#include<conio.h>
+//pass value / object
+/*
+class myClass
+{
+	public:
+	void myFunction(int a, int b)
+	{
+		cout<<a;
+		cout<<"\n"<<b;
+	}
+};
+void main()
+{
+
+	clrscr();
+	myClass m;
+	//pass value
+	m.myFunction(12,23);
+
+	getch();
+} */
+
+//return value
+/*
+class myClass
+{
+	public:
+	int t;
+	int myFunction(int a, int b)
+	{
+		cout<<a;
+		cout<<"\n"<<b;
+		t=a+b;
+		return t;
+	}
+};
+void main()
+{
+
+	int st;
+	clrscr();
+	myClass m;
+	//pass value
+	st = m.myFunction(120,23);
+	cout<<"\n"<<st;
+
+	getch();
+}
+*/
+
+//optional parameter
+
+class myClass
+{
+	public:
+	void myFunction(int a=10, int b=10)
+	{
+		cout<<a;
+		cout<<"\n"<<b;
+	}
+};
+void main()
+{
+
+	clrscr();
+	myClass m;
+	//pass value
+	m.myFunction(1,2);
+
+	getch();
+}
+
+==============================
+
+OOps
+=> object oriented pro.system
+=> easy, re-useable
+=> memory side benefit
+
+=> class - object
+
+class
+=> collection of object [multiple variables, functions]
+
+object
+=> representative of class
+
+
+
+class-object
+
+single obj
+multi obj
+array of obj
+
+
+class className
+{
+	visibility / Access Specifier
+	1. public, 2.private, 3.protected
+};
+void main()
+{
+	// object
+
+	ClassName obj;
+}
+
+=================
+
+#include<iostream.h>
+#include<conio.h>
+//single object
+/*
+class myClass
+{
+	public:
+	int a,b,total;
+
+	void myData()
+	{
+		cout<<"A = ";
+		cin>>a;  
+void mySum()
+{
+              total= a+a;
+              cout<<"Total ==>"<<total;
+}
+{
+	clrscr();
+	myClass m;
+	m.myData();
+	m.mySum();
+
+
+
+	getch();
+}
+*/
+
+//===========================================
+
+//multi object
+/*
+class myClass
+{
+	public:
+	int a,t;
+	void myPrint()
+	{
+		cout<<"A = ";
+		cin>>a;
+	}
+	void myTotal(myClass m , myClass m1)
+	{
+		t=m.a+m1.a;
+		cout<<t;
+	}
+
+};
+void main()
+{
+	clrscr();
+	myClass m,m1;
+	m.myPrint();
+	m1.myPrint();
+	//pass object
+	m.myTotal(m,m1);
+
+
+	getch();
+}
+*/
+
+
+//===============================================
+
+//array of object
+
+class myClass
+{
+	public:
+	int a;
+
+	void data()
+	{
+		cout<<"A = ";
+		cin>>a;
+	}
+};
+void main()
+{
+	int n,i;
+	clrscr();
+	myClass m[100];
+
+	cout<<"N = ";
+	cin>>n;
+
+	for(i=0 ; i<n ; i++)
+	{
+		m[i].data();
+	}
+
+	getch();
+}
+
+
+=====================================
+
+#include<iostream.h>
+#include<conio.h>
+void main()
+{
+
+
+      /*	int a[5] = {12,23,34,45,56},i;
+	clrscr();
+
+
+	for(i=0 ; i<5 ; i++)
+	{
+		cout<<"\na["<<i<<"] = "<<a[i];
+	}
+	*/
+
+
+	int a[5],n,i;
+
+	clrscr();
+
+	cout<<"Enter No :- ";
+	cin>>n;
+
+	for(i=0 ; i<n ; i++)
+	{
+		cout<<"a["<<i<<"] = ";
+		cin>>a[i];
+	}
+
+
+
+	getch();
+
+
+}
+
+
+
+
+C
+=> POP
+
+C++
+=> c advance
+=> 1982-83
+=> bjarne strostrup
+=> USA AT & T => Bell lab
+=> OOPS => class-object
+
+=> top to bottom
+=> void main
+=> structure
+
+=> iostream.h => input output stream
+=> conio.h => console input output
+
+
+=> printf, scanf
+
+=> C++ => cout , cin
+
+=> excess modifre not
+%d,%c,%f,%s
+
+=> C++ default type
+=> cout ==> << , cin ==>  >>
+
+
+printf("MSG");
+cout<<"MSG";
+
+scanf("%d",&a);
+cin>>a;
+
+
+#include<iostream.h>
+#include<conio.h>
+void main()
+{
+	int a=12,b,total;
+	clrscr();
+
+	cout<<"Hello";
+	cout<<"\nnew line"<<endl;
+	cout<<"Test \t\t msg";
+
+	cout<<"\nA = "<<a;
+	cout<<"\nB = ";
+	cin>>b;
+
+	total=a+b;
+	cout<<"\nTotal = "<<total<<endl;
+
+	if(a>b)
+	{
+		cout<<"A is max";
+	}
+	else
+	{
+		cout<<"B is max";
+	}
+
+
+
+	getch();
+}
+
+
+
+========= Core concept =============
+
+Operators
+Control statement
+loops
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
